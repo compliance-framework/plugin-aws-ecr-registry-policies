@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.2](https://github.com/compliance-framework/plugin-aws-ecr-registry-policies/compare/v0.1.1...v0.1.2) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** bump opa to v1.22.0 ([#12](https://github.com/compliance-framework/plugin-aws-ecr-registry-policies/issues/12)) ([48bda06](https://github.com/compliance-framework/plugin-aws-ecr-registry-policies/commit/48bda06dd08a6f17dbb1fe5d11ec6af8e27708ca))
+
 ## [0.1.1](https://github.com/compliance-framework/plugin-aws-ecr-registry-policies/compare/v0.1.0...v0.1.1) (2026-10-28)
 
 
